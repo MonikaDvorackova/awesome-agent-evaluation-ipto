@@ -48,7 +48,7 @@ An assistant can write a convincing confirmation without changing the order. Pic
 - [Phoenix](https://github.com/Arize-ai/phoenix) - Inspect agent traces to locate the first tool call that sent a task off course.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Turn example failures into repeatable checks with explicit evaluation metrics.
 - [MLflow](https://github.com/mlflow/mlflow) - Connect evaluation results to experiment runs and compare traces across versions.
-- [AIGov runtime enforcement benchmark](https://github.com/AIGovDev/aigov-openai-agents-runtime-benchmark) - Compare proposed agent tool calls with signed execution receipts and independently observed SQLite effects in scripted regression trials.
+- [AIGov runtime enforcement benchmark](https://github.com/AIGovDev/aigov-openai-agents-runtime-benchmark) - Compare direct calls, decision-only checks and signed authorization by reading back SQLite state after each scripted tool call.
 
 ## Related lists
 
